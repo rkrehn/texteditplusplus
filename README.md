@@ -82,6 +82,11 @@ The language is picked from the file name or extension, or from the content (`<?
 - Keeps each file's encoding (UTF-8, UTF-8 with BOM, UTF-16, Windows-1252) and line endings
 - Drop files on the window to open them
 
+## Screenshot
+
+<img width="1099" height="780" alt="image" src="https://github.com/user-attachments/assets/73d4fbaa-47b5-495f-9501-ae9bf2ca552c" />
+
+
 ## Install
 
 There's no prebuilt download yet. You build it from source, which takes about a minute.
