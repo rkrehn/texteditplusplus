@@ -202,3 +202,7 @@ Issues and pull requests are welcome. The code has no dependencies, so `./build.
 ## License
 
 No license has been chosen yet. Add a `LICENSE` file (MIT is a common choice for small tools like this) before publishing.
+
+## Donations
+
+[Donate](https://www.paypal.com/donate/?hosted_button_id=E67KQM3NRZE6W)
