@@ -100,7 +100,7 @@ xcode-select --install   # only if you don't already have them
 **Build and install:**
 
 ```bash
-git clone https://github.com/<your-username>/TextEditPlusPlus.git
+git clone https://github.com/rkrehn/TextEditPlusPlus.git
 cd TextEditPlusPlus
 ./build.sh --install
 ```
